@@ -1,0 +1,11 @@
+# Switches the extension on for every user of the machine who has not chosen
+# their extensions themselves: this changes the *default* of Cinnamon's list of
+# enabled extensions, which is empty as Cinnamon and Linux Mint ship it.
+#
+# Which extensions run is a per-user setting, so installing the files alone put
+# the sound slider and the dialog's colours on one account only - the one that
+# switched the extension on by hand. A user who has already enabled or disabled
+# extensions keeps exactly their own list; they can add this one under
+# System Settings -> Extensions.
+[org.cinnamon]
+enabled-extensions=['greeter-fprint-polkit@soulinferno']

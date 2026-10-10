@@ -22,6 +22,13 @@ install_data(
     install_dir: datadir / 'cinnamon' / 'cinnamon-settings' / 'modules',
 )
 
+# On by default for every user who has not chosen their extensions themselves.
+install_data(
+    'data' / '90_cinnamon-extension-fprint.gschema.override',
+    install_dir: datadir / 'glib-2.0' / 'schemas',
+)
+meson.add_install_script('meson' / 'postinstall.sh')
+
 # Cinnamon translates an extension's name and description with the uuid as the
 # gettext domain, so the extension carries a small catalogue of its own. The
 # messages it shows in the dialog come from greeter-fprint's catalogue.

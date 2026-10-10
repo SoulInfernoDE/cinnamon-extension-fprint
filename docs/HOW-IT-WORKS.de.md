@@ -2,6 +2,24 @@
 
 *[English](HOW-IT-WORKS.md) · **Deutsch***
 
+## Für jeden Benutzer eingeschaltet
+
+Welche Erweiterungen laufen, ist eine Einstellung pro Benutzer,
+`org.cinnamon enabled-extensions`. Die Dateien allein zu installieren, brachte
+Regler und Dialogfarben deshalb nur auf ein Konto: das, auf dem die Erweiterung
+von Hand eingeschaltet wurde. Die Installation liefert darum zusätzlich ein
+GSettings-Override, `90_cinnamon-extension-fprint.gschema.override`, das diese
+Erweiterung zur *Voreinstellung* dieser Liste macht – sie ist bei Cinnamon und
+Linux Mint ab Werk leer – und kompiliert die Schema-Datenbank neu. Overrides sind
+der Weg, auf dem Distributionen ihre eigenen Voreinstellungen setzen; die von
+Mint liegen im selben Verzeichnis.
+
+Eine Voreinstellung gilt nur dort, wo ein Benutzer den Schlüssel nicht gesetzt
+hat. Wer schon Erweiterungen ein- oder ausgeschaltet hat, behält genau seine
+eigene Liste und ergänzt diese in den Systemeinstellungen. Ein laufendes Cinnamon
+behält die Voreinstellungen, mit denen es gestartet ist; andere Benutzer bekommen
+die Erweiterung also bei ihrer nächsten Anmeldung.
+
 ## Den Dialog zur Laufzeit erweitern
 
 Cinnamons Legitimierungsdialog ist JavaScript im Cinnamon-Prozess:

@@ -2,6 +2,22 @@
 
 ***English** · [Deutsch](HOW-IT-WORKS.de.md)*
 
+## On for every user
+
+Which extensions run is a per-user setting, `org.cinnamon enabled-extensions`,
+so installing the files alone put the slider and the dialog's colours on one
+account only: the one that had switched the extension on by hand. The install
+therefore also ships a GSettings override,
+`90_cinnamon-extension-fprint.gschema.override`, which makes this extension the
+*default* of that list - empty as Cinnamon and Linux Mint ship it - and
+recompiles the schema database. Overrides are how distributions set their own
+defaults; Mint's sit in the same directory.
+
+A default only applies where a user has not set the key. Anyone who has already
+enabled or disabled extensions keeps exactly their own list and adds this one
+in System Settings. A running Cinnamon keeps the defaults it started with, so
+other users get the extension at their next login.
+
 ## Extending the dialog at runtime
 
 Cinnamon's authentication dialog is JavaScript inside the Cinnamon process:

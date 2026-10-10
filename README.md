@@ -69,9 +69,13 @@ ninja -C build
 sudo ninja -C build install
 ```
 
-Then switch it on under **System Settings → Extensions** as "Fingerprint
-authentication dialog". The Fingerprint sounds page needs no switching on; it
-appears once installed.
+That is all, for every user of the machine: the extension is switched on by
+default, and each user gets it at their next login. Which extensions run is a
+per-user setting in Cinnamon, so the install changes its *default* - which
+leaves alone anyone who has already chosen their extensions themselves. Those
+users switch it on under **System Settings → Extensions**, as "Fingerprint
+authentication dialog". The Fingerprint sounds page is there for everyone
+either way.
 
 Without root, copy `greeter-fprint-polkit@soulinferno/` to
 `~/.local/share/cinnamon/extensions/`; only its name in the Extensions list

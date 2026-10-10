@@ -70,9 +70,13 @@ ninja -C build
 sudo ninja -C build install
 ```
 
-Danach unter **Systemeinstellungen → Erweiterungen** als „Fingerabdruck im
-Legitimierungsdialog“ einschalten. Die Seite „Fingerabdruck-Töne“ muss nicht
-eingeschaltet werden; sie ist nach der Installation da.
+Das ist alles, für jeden Benutzer des Rechners: Die Erweiterung ist ab Werk
+eingeschaltet, und jeder Benutzer bekommt sie bei seiner nächsten Anmeldung.
+Welche Erweiterungen laufen, speichert Cinnamon pro Benutzer; die Installation
+ändert deshalb die *Voreinstellung* – wer seine Erweiterungen schon selbst
+gewählt hat, bleibt davon unberührt und schaltet sie unter **Systemeinstellungen
+→ Erweiterungen** als „Fingerabdruck im Legitimierungsdialog“ ein. Die Seite
+„Fingerabdruck-Töne“ ist in jedem Fall für alle da.
 
 Ohne root: `greeter-fprint-polkit@soulinferno/` nach
 `~/.local/share/cinnamon/extensions/` kopieren; nur ihr Name in der Liste der
