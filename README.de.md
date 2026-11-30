@@ -1,8 +1,8 @@
+<h1 align="center">cinnamon-extension-fprint</h1>
+
 <p align="center">
   <img src="docs/logo.svg" width="128" alt="Logo von cinnamon-extension-fprint">
 </p>
-
-<h1 align="center">cinnamon-extension-fprint</h1>
 
 *[English](README.md) · **Deutsch***
 
