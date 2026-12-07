@@ -4,7 +4,9 @@
   <img src="docs/logo.svg" width="128" alt="Logo von cinnamon-extension-fprint">
 </p>
 
-*[English](README.md) · **Deutsch***
+<p align="center">
+  <i><a href="README.md">English</a> · <b>Deutsch</b></i>
+</p>
 
 Fingerabdruck-Farben für Cinnamons Legitimierungsdialog – den, den `pkexec`,
 Software-Installationen und alles andere zeigen, was polkit um Erlaubnis fragt.

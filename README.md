@@ -4,7 +4,9 @@
   <img src="docs/logo.svg" width="128" alt="cinnamon-extension-fprint logo">
 </p>
 
-***English** · [Deutsch](README.de.md)*
+<p align="center">
+  <i><b>English</b> · <a href="README.de.md">Deutsch</a></i>
+</p>
 
 Fingerprint colours for Cinnamon's authentication dialog — the one `pkexec`,
 software installs and anything else that asks polkit for permission put on
